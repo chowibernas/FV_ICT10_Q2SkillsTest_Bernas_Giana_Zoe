@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+    
+    <style>
+        body {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        select, button {
+            border-radius: 30px;
+            padding:10px;
+        }
+
+        button {
+            background-color: #4B9DA9;
+            color: white;
+        }
+
+        button:hover {
+            color: #efd378
+        }
+
+        h1 {
+            background-color: #4B9DA9;
+            color: #efd378;
+            padding: 20px;
+        }
+
+    </style>
+
+    <body>
+        <h1> School Club Information </h1>
+        <p> Select a club to get that club's information. </p>
+        
+        <br><br>
+
+        <!-- Below is the club selection -->
+        <label for="clubs_selection"> Select a club: </label>
+            <select name="clubs_selection" id="clubs_selection">
+                <option value="" disabled selected>Select a Club</option>
+                <option value="Marching Band">Marching Band</option>
+                <option value="Glee Club">Glee Club</option>
+                <option value="Dance Club">Dance Club</option>
+                <option value="Math Club">Math Club</option>
+                <option value="Science Club">Science Club</option>
+                <option value="Communications Arts Club">Communication Arts Club</option>
+                <option value="COCC Club">COCC Club</option>
+                <option value="Social Science Club">Social Science Club</option>
+                <option value="Volleyball Varsity">Volleyball Varsity</option>
+                <option value="Basketball Varsity">Basketball Varsity</option>
+            </select>
+
+            <br><br>
+
+            <button py-click="club_info_show">Show Club Information</button>
+
+            <!-- I added this because it results to an error without it-->
+            <div id="pfchosenclub"></div>
+
+            <!--FOR THE LINE BREAK + OUTPUT-->
+            <div id="chosen_club" style="white-space: pre; text-align: center;"></div>
+
+
+    </body>
+    <script type="py" src="main.py"></script>
+    </head>
+    </html>
